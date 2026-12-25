@@ -1,0 +1,6 @@
+{
+  "name": "Foydali",
+  "description": "Kundalik hayot, moliya, ta'lim va texnologiya bo'yicha foydali qo'llanmalar, layk tizimi, foydali vositalar va boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
